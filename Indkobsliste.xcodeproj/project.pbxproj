@@ -1,0 +1,403 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* IndkobCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000002 /* IndkobCore */; };
+		B10000000000000000000003 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* AppDependencies.swift */; };
+		B10000000000000000000005 /* IndkobslisteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* IndkobslisteApp.swift */; };
+		B10000000000000000000007 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* RootView.swift */; };
+		B1000000000000000000000A /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* Components.swift */; };
+		B1000000000000000000000C /* DomainAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* DomainAppearance.swift */; };
+		B1000000000000000000000E /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000D /* FlowLayout.swift */; };
+		B10000000000000000000010 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000F /* Theme.swift */; };
+		B10000000000000000000014 /* ItemEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000013 /* ItemEditorView.swift */; };
+		B10000000000000000000017 /* ListDetailComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000016 /* ListDetailComponents.swift */; };
+		B10000000000000000000019 /* ListDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000018 /* ListDetailView.swift */; };
+		B1000000000000000000001C /* ListEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001B /* ListEditorView.swift */; };
+		B1000000000000000000001F /* ListsComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001E /* ListsComponents.swift */; };
+		B10000000000000000000021 /* ListsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000020 /* ListsView.swift */; };
+		B10000000000000000000024 /* StoreModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000023 /* StoreModeView.swift */; };
+		B10000000000000000000027 /* PreviewSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000026 /* PreviewSupport.swift */; };
+		B10000000000000000000029 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000028 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000003 /* Indkobsliste.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Indkobsliste.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000002 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* IndkobslisteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndkobslisteApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B10000000000000000000009 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		B1000000000000000000000B /* DomainAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainAppearance.swift; sourceTree = "<group>"; };
+		B1000000000000000000000D /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
+		B1000000000000000000000F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B10000000000000000000013 /* ItemEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemEditorView.swift; sourceTree = "<group>"; };
+		B10000000000000000000016 /* ListDetailComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListDetailComponents.swift; sourceTree = "<group>"; };
+		B10000000000000000000018 /* ListDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListDetailView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001B /* ListEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListEditorView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001E /* ListsComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListsComponents.swift; sourceTree = "<group>"; };
+		B10000000000000000000020 /* ListsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListsView.swift; sourceTree = "<group>"; };
+		B10000000000000000000023 /* StoreModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreModeView.swift; sourceTree = "<group>"; };
+		B10000000000000000000026 /* PreviewSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewSupport.swift; sourceTree = "<group>"; };
+		B10000000000000000000028 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* IndkobCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000004 /* Indkobsliste */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* App */,
+				B10000000000000000000008 /* DesignSystem */,
+				B10000000000000000000011 /* Features */,
+				B10000000000000000000025 /* Previews */,
+				B10000000000000000000028 /* Assets.xcassets */,
+			);
+			path = Indkobsliste;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000006 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000004 /* Indkobsliste */,
+				A10000000000000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000003 /* Indkobsliste.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000002 /* AppDependencies.swift */,
+				B10000000000000000000004 /* IndkobslisteApp.swift */,
+				B10000000000000000000006 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000008 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000009 /* Components.swift */,
+				B1000000000000000000000B /* DomainAppearance.swift */,
+				B1000000000000000000000D /* FlowLayout.swift */,
+				B1000000000000000000000F /* Theme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000011 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000012 /* ItemEditor */,
+				B10000000000000000000015 /* ListDetail */,
+				B1000000000000000000001A /* ListEditor */,
+				B1000000000000000000001D /* Lists */,
+				B10000000000000000000022 /* StoreMode */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000012 /* ItemEditor */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000013 /* ItemEditorView.swift */,
+			);
+			path = ItemEditor;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000015 /* ListDetail */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000016 /* ListDetailComponents.swift */,
+				B10000000000000000000018 /* ListDetailView.swift */,
+			);
+			path = ListDetail;
+			sourceTree = "<group>";
+		};
+		B1000000000000000000001A /* ListEditor */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000001B /* ListEditorView.swift */,
+			);
+			path = ListEditor;
+			sourceTree = "<group>";
+		};
+		B1000000000000000000001D /* Lists */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000001E /* ListsComponents.swift */,
+				B10000000000000000000020 /* ListsView.swift */,
+			);
+			path = Lists;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000022 /* StoreMode */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000023 /* StoreModeView.swift */,
+			);
+			path = StoreMode;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000025 /* Previews */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000026 /* PreviewSupport.swift */,
+			);
+			path = Previews;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000008 /* Indkobsliste */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000009 /* Build configuration list for PBXNativeTarget "Indkobsliste" */;
+			buildPhases = (
+				A1000000000000000000000A /* Sources */,
+				A10000000000000000000005 /* Frameworks */,
+				A1000000000000000000000B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Indkobsliste;
+			packageProductDependencies = (
+				A10000000000000000000002 /* IndkobCore */,
+			);
+			productName = Indkobsliste;
+			productReference = A10000000000000000000003 /* Indkobsliste.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1000000000000000000000C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A10000000000000000000008 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A1000000000000000000000D /* Build configuration list for PBXProject "Indkobsliste" */;
+			developmentRegion = da;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				da,
+				Base,
+			);
+			mainGroup = A10000000000000000000006;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A1000000000000000000000E /* XCLocalSwiftPackageReference "IndkobCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A10000000000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000008 /* Indkobsliste */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1000000000000000000000B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000029 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1000000000000000000000A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000003 /* AppDependencies.swift in Sources */,
+				B10000000000000000000005 /* IndkobslisteApp.swift in Sources */,
+				B10000000000000000000007 /* RootView.swift in Sources */,
+				B1000000000000000000000A /* Components.swift in Sources */,
+				B1000000000000000000000C /* DomainAppearance.swift in Sources */,
+				B1000000000000000000000E /* FlowLayout.swift in Sources */,
+				B10000000000000000000010 /* Theme.swift in Sources */,
+				B10000000000000000000014 /* ItemEditorView.swift in Sources */,
+				B10000000000000000000017 /* ListDetailComponents.swift in Sources */,
+				B10000000000000000000019 /* ListDetailView.swift in Sources */,
+				B1000000000000000000001C /* ListEditorView.swift in Sources */,
+				B1000000000000000000001F /* ListsComponents.swift in Sources */,
+				B10000000000000000000021 /* ListsView.swift in Sources */,
+				B10000000000000000000024 /* StoreModeView.swift in Sources */,
+				B10000000000000000000027 /* PreviewSupport.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1000000000000000000000F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10000000000000000000010 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M62AFY56HD;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Indkøbsliste";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dk.andreas.indkobsliste;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A10000000000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M62AFY56HD;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Indkøbsliste";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dk.andreas.indkobsliste;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000009 /* Build configuration list for PBXNativeTarget "Indkobsliste" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000011 /* Debug */,
+				A10000000000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000000000000000000000D /* Build configuration list for PBXProject "Indkobsliste" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000000F /* Debug */,
+				A10000000000000000000010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A1000000000000000000000E /* XCLocalSwiftPackageReference "IndkobCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = IndkobCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A10000000000000000000002 /* IndkobCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = IndkobCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A1000000000000000000000C /* Project object */;
+}
