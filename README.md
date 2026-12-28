@@ -1,4 +1,4 @@
-# Indkøbsliste (Shopping List)
+# Indkøbsliste (Grocery List)
 
 A shopping list app for iPhone, written in Swift and SwiftUI. The app works offline, has no external dependencies and follows the phone's light or dark appearance. The user interface is in Danish.
 
