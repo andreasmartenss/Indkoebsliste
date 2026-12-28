@@ -58,6 +58,18 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		A10000000000000000000004 /* Indkobsliste */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* App */,
+				B10000000000000000000008 /* DesignSystem */,
+				B10000000000000000000011 /* Features */,
+				B10000000000000000000025 /* Previews */,
+				B10000000000000000000028 /* Assets.xcassets */,
+			);
+			path = Indkobsliste;
+			sourceTree = "<group>";
+		};
 		A10000000000000000000006 = {
 			isa = PBXGroup;
 			children = (
@@ -93,6 +105,18 @@
 				B1000000000000000000000F /* Theme.swift */,
 			);
 			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000011 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000012 /* ItemEditor */,
+				B10000000000000000000015 /* ListDetail */,
+				B1000000000000000000001A /* ListEditor */,
+				B1000000000000000000001D /* Lists */,
+				B10000000000000000000022 /* StoreMode */,
+			);
+			path = Features;
 			sourceTree = "<group>";
 		};
 		B10000000000000000000012 /* ItemEditor */ = {
@@ -137,36 +161,12 @@
 			path = StoreMode;
 			sourceTree = "<group>";
 		};
-		B10000000000000000000011 /* Features */ = {
-			isa = PBXGroup;
-			children = (
-				B10000000000000000000012 /* ItemEditor */,
-				B10000000000000000000015 /* ListDetail */,
-				B1000000000000000000001A /* ListEditor */,
-				B1000000000000000000001D /* Lists */,
-				B10000000000000000000022 /* StoreMode */,
-			);
-			path = Features;
-			sourceTree = "<group>";
-		};
 		B10000000000000000000025 /* Previews */ = {
 			isa = PBXGroup;
 			children = (
 				B10000000000000000000026 /* PreviewSupport.swift */,
 			);
 			path = Previews;
-			sourceTree = "<group>";
-		};
-		A10000000000000000000004 /* Indkobsliste */ = {
-			isa = PBXGroup;
-			children = (
-				B10000000000000000000001 /* App */,
-				B10000000000000000000008 /* DesignSystem */,
-				B10000000000000000000011 /* Features */,
-				B10000000000000000000025 /* Previews */,
-				B10000000000000000000028 /* Assets.xcassets */,
-			);
-			path = Indkobsliste;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -311,6 +311,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M62AFY56HD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Indkøbsliste";
@@ -323,7 +324,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = dk.example.indkobsliste;
+				PRODUCT_BUNDLE_IDENTIFIER = dk.andreas.indkobsliste;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -339,6 +340,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M62AFY56HD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Indkøbsliste";
@@ -351,7 +353,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = dk.example.indkobsliste;
+				PRODUCT_BUNDLE_IDENTIFIER = dk.andreas.indkobsliste;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -363,20 +365,20 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A1000000000000000000000D /* Build configuration list for PBXProject "Indkobsliste" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				A1000000000000000000000F /* Debug */,
-				A10000000000000000000010 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		A10000000000000000000009 /* Build configuration list for PBXNativeTarget "Indkobsliste" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A10000000000000000000011 /* Debug */,
 				A10000000000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000000000000000000000D /* Build configuration list for PBXProject "Indkobsliste" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000000F /* Debug */,
+				A10000000000000000000010 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
